@@ -1,0 +1,26 @@
+[Unit]
+Description=Persona Taiwan - WS-RFIDALL-8 RFID Forwarder
+Documentation=https://github.com/jeffyuan0420/persona-rfid-forwarder
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/opt/rfid-forwarder
+EnvironmentFile=/opt/rfid-forwarder/.env
+ExecStart=/opt/rfid-forwarder/venv/bin/python /opt/rfid-forwarder/forwarder.py
+Restart=on-failure
+RestartSec=10s
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=rfid-forwarder
+
+# 安全強化
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
