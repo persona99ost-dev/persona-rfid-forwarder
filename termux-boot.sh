@@ -5,7 +5,7 @@
 #   1. 抓檔到正確位置：
 #      mkdir -p ~/.termux/boot
 #      curl -o ~/.termux/boot/start-rfid-forwarder.sh \
-#        https://raw.githubusercontent.com/jeffyuan0420/persona-rfid-forwarder/main/termux-boot.sh
+#        https://raw.githubusercontent.com/persona99ost-dev/persona-rfid-forwarder/main/termux-boot.sh
 #      chmod +x ~/.termux/boot/start-rfid-forwarder.sh
 #
 #   2. 打開 Termux:Boot app 一次（啟用服務）

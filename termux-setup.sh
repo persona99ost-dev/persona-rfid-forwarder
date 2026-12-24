@@ -3,7 +3,7 @@
 # RFID Forwarder — Termux 一鍵安裝腳本
 #
 # 用法（在 Termux 裡貼這一行，Enter）：
-#   curl -sSL https://raw.githubusercontent.com/jeffyuan0420/persona-rfid-forwarder/main/termux-setup.sh | bash
+#   curl -sSL https://raw.githubusercontent.com/persona99ost-dev/persona-rfid-forwarder/main/termux-setup.sh | bash
 #
 # 這支腳本會做完 TERMUX_DEPLOYMENT.md 裡 Step 3–9（裝套件、clone repo、寫 .env、
 # 設開機腳本）。裝 2 個 APK（Termux + Termux:Boot）跟以下這些 GUI 操作還是要手動做，
@@ -17,7 +17,7 @@ set -e
 
 REPO_DIR="$HOME/persona-rfid-forwarder"
 FORWARDER_DIR="$REPO_DIR"
-BOOT_SCRIPT_URL="https://raw.githubusercontent.com/jeffyuan0420/persona-rfid-forwarder/main/termux-boot.sh"
+BOOT_SCRIPT_URL="https://raw.githubusercontent.com/persona99ost-dev/persona-rfid-forwarder/main/termux-boot.sh"
 
 echo "==> [1/6] 更新 Termux 套件（可能要 1-2 分鐘）"
 # v1.58.12 — 加 --force-confdef/--force-confnew：真機測試時卡在 dpkg 設定檔衝突互動問答
@@ -42,7 +42,7 @@ if [ -d "$REPO_DIR/.git" ]; then
   echo "    已經 clone 過，改用 git pull 更新"
   cd "$REPO_DIR" && git pull
 else
-  git clone https://github.com/jeffyuan0420/persona-rfid-forwarder.git "$REPO_DIR"
+  git clone https://github.com/persona99ost-dev/persona-rfid-forwarder.git "$REPO_DIR"
 fi
 
 cd "$FORWARDER_DIR"

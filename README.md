@@ -77,7 +77,7 @@
 
 ```bash
 # 1. 在 Pi 上 clone 本 repo
-git clone https://github.com/jeffyuan0420/persona-rfid-forwarder.git
+git clone https://github.com/persona99ost-dev/persona-rfid-forwarder.git
 cd persona-rfid-forwarder
 
 # 2. 一鍵安裝
@@ -244,7 +244,7 @@ sudo systemctl restart rfid-forwarder
 
 ```bash
 cd /opt/rfid-forwarder
-sudo curl -fsSL https://raw.githubusercontent.com/jeffyuan0420/persona-rfid-forwarder/main/forwarder.py -o forwarder.py
+sudo curl -fsSL https://raw.githubusercontent.com/persona99ost-dev/persona-rfid-forwarder/main/forwarder.py -o forwarder.py
 sudo systemctl restart rfid-forwarder
 ```
 

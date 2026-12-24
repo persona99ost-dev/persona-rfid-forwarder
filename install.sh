@@ -3,7 +3,7 @@
 # RFID Forwarder 一鍵安裝（Raspberry Pi OS / Debian / Ubuntu）
 #
 # 用法：
-#   curl -sSL https://raw.githubusercontent.com/jeffyuan0420/persona-rfid-forwarder/main/install.sh | sudo bash
+#   curl -sSL https://raw.githubusercontent.com/persona99ost-dev/persona-rfid-forwarder/main/install.sh | sudo bash
 #
 # 或先 clone：
 #   sudo bash docs/rfid-forwarder/install.sh
@@ -12,7 +12,7 @@ set -euo pipefail
 
 INSTALL_DIR="/opt/rfid-forwarder"
 SERVICE_NAME="rfid-forwarder"
-GIT_RAW_BASE="https://raw.githubusercontent.com/jeffyuan0420/persona-rfid-forwarder/main"
+GIT_RAW_BASE="https://raw.githubusercontent.com/persona99ost-dev/persona-rfid-forwarder/main"
 
 if [[ "${EUID}" -ne 0 ]]; then
   echo "請用 sudo 執行此腳本"

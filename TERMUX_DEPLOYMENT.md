@@ -79,7 +79,7 @@ pkg install -y curl
 forwarder.py、設定 .env、設開機腳本」，取代原本手動打十幾行指令的 Step 3–9：
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/jeffyuan0420/persona-rfid-forwarder/main/termux-setup.sh | bash
+curl -sSL https://raw.githubusercontent.com/persona99ost-dev/persona-rfid-forwarder/main/termux-setup.sh | bash
 ```
 
 跑到一半會問你 3 個值（跟資訊組長或雲端 `rfid_readers` 表核對）：
